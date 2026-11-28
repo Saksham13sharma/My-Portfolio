@@ -3,14 +3,13 @@ import { MdCloudDone } from "react-icons/md";
 import { MdOutlineQueryStats } from 'react-icons/md';
 import { SiTailwindcss, SiHtml5, SiJavascript } from "react-icons/si";
 
-import profileImg from '/profile.jpeg';
+import profileImg from '/profile.webp';
 import MyJourneyImg from '/Myjourney.png'
-import projectImg1 from '/projectImg1.png';
-import projectImg2 from '/projectImg2.png';
-import projectImg3 from '/projectImg3.png';
-// import projectImg4 from '/projectImg4.png';
-import projectImg5 from '/xevamedialabs.png';
-import projectImg6 from '/devbhoomi.png';
+import projectImg1 from '/projectImg1.webp';
+import projectImg2 from '/projectImg2.webp';
+import projectImg3 from '/projectImg3.webp';
+import projectImg5 from '/xevamedialabs.webp';
+import projectImg6 from '/devbhoomi.webp';
 
 
 
