@@ -36,23 +36,26 @@ const About = () => {
 
                         <div className='rounded-2xl p-8 '>
                             <h3 className='text-2xl mb-6 font-semibold'>My Journey</h3>
-                            <p className='text-gray-300 mb-6 text-justify'>I’m a passionate frontend developer who also works on the backend, allowing me to build complete and scalable web applications. From clean UI/UX to optimized server-side logic, I enjoy working across the full stack to deliver smooth and well-structured user experiences.
+                            <p className='text-gray-300 mb-6 text-justify'>I’m a passionate **Full Stack Developer** with a strong focus on frontend development and hands-on experience in backend technologies, enabling me to build complete, scalable, and high-performance web applications. From creating clean, responsive UI/UX to developing efficient server-side logic and database management, I enjoy working across the entire development lifecycle.
+                                <br/>
 
+Alongside development, I have expertise in **SEO (Search Engine Optimization)**, including on-page and technical SEO, keyword research, content optimization, schema markup, and website performance optimization to improve search visibility and organic growth.
+<br/>
+<br/>
 
-</p>
-                            <p className='text-gray-300 mb-12 text-justify'>Along with full-stack development, I explore AI integration, using modern AI tools and APIs to automate workflows, enhance user experiences, and create smarter applications. I love turning ideas into real, meaningful products that are modern, responsive, and user-centered.
+I also explore **AI integration**, leveraging modern AI tools and APIs to automate workflows, enhance user experiences, and build smarter applications. I love transforming ideas into meaningful digital products that combine modern technologies, strong performance, search visibility, and user-centered design.
 </p>
 
                             {/* cards */}
                             <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
                                 {
                                     aboutInfo.map((data,index)=>(
-                                        <div key={index} className='bg-dark-300 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-2 cursor-pointer'>
-                                            <div className='text-purple text-4xl mb-4'>
+                                        <div key={index} className='bg-dark-300 rounded-2xl px-4 py-3 transition-transform duration-300 hover:-translate-y-2 cursor-pointer flex gap-4 justify-center items-center'>
+                                            <div className='text-purple text-3xl '>
                                                 <data.icon/>
                                             </div>
-                                            <h3 className='text-xl font-semibold mb-3'>{data.title}</h3>
-                                            <p className='text-gray-300'>{data.description}</p>
+                                            <h3 className='text-xl font-semibold'>{data.title}</h3>
+                                            
                                         </div>
                                     ))
                                 }

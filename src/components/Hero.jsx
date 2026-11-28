@@ -15,7 +15,7 @@ const Hero = () => {
                     <h2 className='text-2xl md:text-4xl font-semibold mb-6 typewriter'>MERN Full Stack Developer</h2>
                     <p className="text-lg text-gray-300 mb-8">Passionate developer crafting clean, user-focused digital experiences with modern web technologies.</p>
                     <div className="flex space-x-4 " >
-                        <a href="#projects" className='bg-purple-500 rounded-lg font-medium px-6 py-3 hover:bg-purple-700 transition duration-300'>View Work</a>
+                        <a href="#projects" className='bg-purple-500 rounded-lg font-medium px-6 py-3 hover:bg-purple-700 transition duration-300'>View My Work</a>
                         <a href="#contact" className='px-6 py-3 border border-purple-500 rounded-lg font-medium hover:bg-purple-500 transition decoration-purple-300'>Contact Me</a>
                     </div>
                 </div>
@@ -23,7 +23,7 @@ const Hero = () => {
                 {/* right-div */}
                 <div className="md:w-1/2 flex justify-center mb-4">
                     <div className="relative w-64 h-64 md:w-80 md:h-80">
-                        <div className='absolute inset-0 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 opacity-70 '>
+                        <div className='absolute inset-0 rounded-full bg-gradient-to-r from-purple-500 to-pink-500  '>
                             <motion.img
                             animate={{y:[0, -10, 0]}}
                             transition={{duration:2, repeat:Infinity, repeatType:"loop", ease:"easeInOut"}}

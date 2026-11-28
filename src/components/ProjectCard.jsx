@@ -7,10 +7,10 @@ const ProjectCard = ({ title, description, image, icons = [], tech = [], demo = 
       <img src={image} alt={title} className='w-full h-60 object-cover' />
       <div className='p-6 bg-dark-100'>
         <h3 className='text-xl font-semibold mb-2'>{title}</h3>
-        <p className='text-gray-300 text-sm mb-4'>{description}</p>
+        <p className='text-gray-300 text-[13px] mb-4'>{description}</p>
         <div className='flex flex-wrap gap-3 mb-3'>
           {tech.map((item, index) => (
-            <span key={index} className='py-1 px-3 bg-dark-300 rounded-full text-sm'>{item}</span>
+            <span key={index} className='py-1 px-3 bg-dark-300 rounded-full text-[13px]'>{item}</span>
           ))}
         </div>
         <div className='flex items-center gap-3 mb-3'>

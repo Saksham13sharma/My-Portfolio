@@ -1,5 +1,6 @@
 import { FaLightbulb, FaPhotoVideo, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt, FaTools, FaNodeJs, FaStripe,FaBrain, FaCss3Alt, FaJs, FaHtml5, FaVuejs,FaGoogle, FaFire, FaDatabase, FaCloud, FaRobot } from 'react-icons/fa';
 import { MdCloudDone } from "react-icons/md";
+import { MdOutlineQueryStats } from 'react-icons/md';
 import { SiTailwindcss, SiHtml5, SiJavascript } from "react-icons/si";
 
 import profileImg from '/profile.jpeg';
@@ -7,7 +8,9 @@ import MyJourneyImg from '/Myjourney.png'
 import projectImg1 from '/projectImg1.png';
 import projectImg2 from '/projectImg2.png';
 import projectImg3 from '/projectImg3.png';
-import projectImg4 from '/projectImg4.png';
+// import projectImg4 from '/projectImg4.png';
+import projectImg5 from '/xevamedialabs.png';
+import projectImg6 from '/devbhoomi.png';
 
 
 
@@ -72,7 +75,7 @@ export const skills = [
     title: 'Tools & Technologies',
     icon: FaTools,
     description: 'Essential tools and technologies I use in my development workflow.',
-    tags: ['VS Code', 'Git & GitHub', 'Postman', 'Thunder Client', 'MongoDB Compass']
+    tags: ['Git & GitHub', 'Postman', 'Thunder Client', 'MongoDB','Cloudinary','Nodemailer']
   },
   {
     title: 'AI Tools & Chatbots',
@@ -84,8 +87,14 @@ export const skills = [
     title: 'Deployment & Hosting ',
     icon: MdCloudDone,
     description: 'Tools I use to deploy, host and optimize web applications smoothly.',
-    tags: ['Netlify', 'Vercel', 'Render', 'GitHub Pages', 'GoDaddy']
+    tags: ['Netlify', 'Vercel', 'Render', 'GitHub Pages', 'Hostinger','Razorhost']
   },
+  {
+  title: 'Search Engine Optimizatin(SEO)',
+  icon: MdOutlineQueryStats,
+  description: 'Tools and techniques I use to improve search engine rankings, optimize websites and drive organic traffic.',
+  tags: ['Google Search Console', 'Google Analytics', 'SEMrush', 'On page SEO','Of page SEO', 'Technical SEO']
+},
   {
     title: 'Video & Photo Editing',
     icon: FaPhotoVideo,
@@ -124,15 +133,24 @@ export const projects = [
     demo: "https://makeover-project.vercel.app/",
     code: "https://github.com/Saksham13sharma/MakeoverProject",
   },
-  {
-    title: "Portfolio Website",
-    description: "A clean and responsive React portfolio built to showcase my skills, projects, and experience with a modern interface and smooth performance.",
-    image: projectImg4,
-    tech: ["React.js", "JavaScript", "Tailwind CSS", "Framer Motion", "Markdown"],
-    icons: [FaReact,FaJs, SiTailwindcss],
-    demo: "https://my-portfolio-d1mn.vercel.app/",
-    code: "https://github.com/Saksham13sharma/My-Portfolio",
-  },
+ {
+  title: "XEVA Media Labs – Digital Agency",
+  description: "A modern digital agency website built to showcase services, projects, and business solutions. Features responsive UI, service pages, contact forms, and a professional user experience.",
+  image: projectImg5,
+  tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS", "Framer Motion"],
+  icons: [FaDatabase, FaServer, FaReact, FaNodeJs, SiTailwindcss],
+  demo: "https://xevamedialabs.com/",
+  code: "#",
+},
+{
+  title: "The Dev Bhoomi Times – News Portal",
+  description: "A dynamic news portal built with the MERN stack, featuring news publishing, category-based browsing, and a responsive interface for delivering the latest news and updates.",
+  image: projectImg6,
+  tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS"],
+  icons: [FaDatabase, FaServer, FaReact, FaNodeJs, SiTailwindcss],
+  demo: "https://thedevbhoomitimes.in",
+  code: "#",
+},
   /* {
     title: "Chat App",
     description: "A real-time chat application with group messaging, emojis, and file sharing.",

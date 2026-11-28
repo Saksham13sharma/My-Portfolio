@@ -10,8 +10,8 @@ const Education = () => {
       level: "B.Tech (Information Technology)",
       year: "2022 – 2026",
       school: "AKTU University",
-      desc: "Recently completed my final-year B.Tech IT examinations and focusing on building real-world projects in frontend and modern web development.",
-      precent:"Result Awaited"
+      desc: "Completed B.Tech in Information Technology and now working as a Full Stack Developer, building scalable web applications with modern frontend and backend technologies.",
+      precent:"7.62 CGPA"
     },
     {
       level: "12th (PCM)",
